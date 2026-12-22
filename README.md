@@ -4,7 +4,7 @@ I'm an AI & Product Engineer in Warsaw. I build production LLM agents, RAG pipel
 
 [Website](https://alekseystrelkov.com) · [Writing](https://alekseystrelkov.com/writing/) · [Products](https://alekseystrelkov.com/projects/) · [RSS](https://alekseystrelkov.com/rss.xml)
 
-[LinkedIn](https://www.linkedin.com/in/aleks-strel/) · [Telegram](https://t.me/RoTor_Ex) · [Email](https://alekseystrelkov.com/contact/)
+[LinkedIn](https://www.linkedin.com/in/aleks-strel/) · [Email](https://alekseystrelkov.com/contact/)
 
 ## Shipped work
 
